@@ -75,3 +75,4 @@ The top-level [results](results/) directory contains selected historical measure
 ## Development
 
 I developed the original GPT and chose the manual model settings. I used Claude and OpenAI Codex for mathematical discussion, implementation, debugging, experiments and documentation. The configuration search uses the local Q-learning code in [config_agent.py](src/config_agent.py).
+
